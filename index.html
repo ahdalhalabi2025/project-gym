@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+    <title>Gym Dashboard</title>
+</head>
+<body>
+
+    <div class="contener">
+
+        <div class="navbar">
+            <h2>GYM</h2>
+
+            <ul>
+                <li>
+                    <i class="fas fa-home" ></i>
+                    <p>الرئيسية</p>
+                </li>
+                <li>
+                    <i class="fas fa-users" ></i>
+                    <p>الاعضاء</p>
+                </li>
+                <li>
+                    <i class="fas fa-home" ></i>
+                    <p>الاشتراكات</p>
+                </li>
+                <li>
+                    <i class="fas fa-home" ></i>
+                    <p>المدربين</p>
+                </li>
+                <li>
+                    <i class="fas fa-cog" ></i>
+                    <p>الاعدادت</p>
+                </li>
+                <li class="logout">
+                    <i class="fas fa-sign-out" ></i>
+                    <p>الخروج</p>
+                </li>
+
+            </ul>
+        </div>
+
+    <div class="ahd">
+
+        <div class="cards">
+            <div class="card">
+                <h3>الدخل الشهري (ج.م)</h3>
+                <p id="p2"></p>
+            </div>
+            <div class="card">
+                <h3>المشتركين النشطين</h3>
+                <p id="p1"></p>
+            </div>
+        </div>
+        <button id="btn1">اضافة</button>
+
+
+                <div class="inputs" id="inputs">
+                    <h2 id="h2">اضافه المشترك</h2>
+                    <input  type="text"   name="المشترك" id="nameclint"   placeholder="اسم المشترك">
+                    <input  type="number" name="الرقم"   id="phonenumber" placeholder="الهاتف">
+                    <input onkeyup="pricetotal()" type="number" name="الرقم"   id="price"       placeholder="مدة الاشتراك">
+                    <input  type="date"   name="التاريخ" id="end"         placeholder="الانتهاء">
+                        <div class="waad">
+                            <button id="delete">الغاء</button>
+                            <button  id="save">حفظ </button>
+
+                        </div>
+                </div>
+
+
+
+           <table class="table1" width="85%">
+             <thead class="thead">
+                <tr>
+                    <td>الحذف</td>
+                    <td>السعر</td>
+                    <td>البدايه</td>
+                    <td>الاشتراك</td>
+                    <td>الهاتف</td>
+                    <td>الاسم</td>
+                    <td>الرقم</td>
+                </tr>
+             </thead>
+
+             
+             <tbody id="tbody">
+                <!-- <tr>
+                    <td><button id="btn2">X</button></td>
+                    <td>21</td>
+                    <td>212</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr> -->
+             </tbody>
+
+          </table>
+
+
+                 
+                
+
+
+        </div>
+
+
+
+    
+</div>
+
+
+
+
+
+
+
+
+
+
+<script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,272 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+
+body
+{
+    background-color: #9a583a;
+}
+
+h2
+{
+    margin-top: 15px;
+}
+.navbar
+{
+        background-color: #0b5330;
+        width:160px;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        align-items: center;
+        color: white;
+        border: 2px solid white;
+        border-radius: 2px;
+        overflow: hidden;
+        padding-left: 15px;
+        padding-right: 15px;
+        
+}
+
+
+ul li
+{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    background-color: #9a583a;
+    margin-top: 5px;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    border-radius: 3px;
+    margin-top: 30px;
+    gap: 20px;    
+    text-align: center;
+}
+
+ul li:hover
+{
+    background-color: #c6a667;
+    transition: 0.5s;
+}
+
+
+ul li a 
+{
+    text-decoration: none;
+    font-size: 25px;
+    display: flex;
+}
+ul li i{
+    color: white;
+} 
+.logout
+{
+    position: absolute;
+    bottom: 0;
+    background-color: red;
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    border-radius: 5px;
+    border: 2px solid wheat ;
+    margin: 3px;
+}
+
+
+
+
+.contener
+{
+    display: flex;
+    
+}
+/* h1
+{
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+} */
+.cards
+{
+    width: 100%;
+    display: flex;
+    justify-content:center;
+    flex-grow: 1;
+    flex-wrap: wrap;
+    margin-top: 7%;
+
+}
+.card
+{
+    width: 15%;
+    padding-left: 80px;
+    padding-right: 80px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    margin-left: 10px;
+    border-radius: 5px;
+    border: none;
+    margin:8px;
+    box-shadow: 10px 0px 25px rgba(0, 0, 0, 0.3);
+}
+
+.card:hover
+{
+    transition: 0.5s;
+    width: 20%;
+}
+
+.card h3
+{
+text-align: center;
+margin-bottom: 20px;
+font-size: 30px;
+}
+.card p
+{
+text-align: center;
+font-size: 20px;
+}
+
+
+.ahd
+{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+#btn1
+{
+    margin-top: 40px;
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-top: 5px;
+        padding-bottom: 5px;    border: none;
+    border-radius: 4px;
+    background-color: #054828;
+    color: white;
+    border: none;
+    font-size: 17px;
+
+}
+
+#btn1:hover
+{
+font-size: 20px;
+}
+
+.table1
+{
+    text-align: center;
+    border: none;
+    margin-top: 40px;
+    padding-bottom: 8px;
+    padding-top: 8px;
+    border-radius: 10px;
+    font-size: 15px;
+    background-color: white;
+    padding-left: 60px;
+    padding-right: 60px;
+    border-collapse: collapse;
+}
+
+table thead tr td
+{
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+table tbody  
+{
+    background-color: gray;
+}
+
+table tbody tr td
+{
+    background-color: rgba(255, 255, 255, 0.699);
+    border-radius: 3px;
+    padding-top:8px;
+    padding-bottom:8px;
+}
+
+
+.inputs
+{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 40px;
+    width: 400px;
+    align-items: center;
+    border-radius: 5px;
+    box-shadow: 10px 0px 20px rgba(0, 0, 0, 0.721);
+    display:none;
+
+}
+
+.inputs input
+{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 20px;
+}
+
+
+
+.waad
+{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+    margin-top: 10px;
+}
+
+.waad button
+{
+    align-items: center;
+    margin-left: 20px;
+}
+
+#save
+{
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-top: 5px;
+        padding-bottom: 5px;
+        border-radius: 5px;
+        color: white;
+        background-color: rgb(52, 52, 249);
+        border: none;
+}
+
+#save:hover{
+    font-size: 18px;
+}
+#delete
+{
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-top: 5px;
+        padding-bottom: 5px;
+        border-radius: 5px;
+        color: white;
+        background-color: rgb(216, 16, 29);
+        border: none;
+
+}
+
+#delete:hover
+{
+    font-size: 18px;
+}
